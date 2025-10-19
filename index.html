@@ -1,13 +1,60 @@
 <!DOCTYPE html>
-<html>
+<html lang="ja">
   <head>
     <meta charset="utf-8">
-    <title>Progate</title>
-    <link rel="stylesheet" href="styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Progate | HTML・CSS の開発環境を用意しよう</title>
+    <meta name="description" content="自分のPCでWebページを開発する方法を学び、HTMLとCSSの開発環境を整えましょう。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="stylesheet.css">
   </head>
   <body>
-    <h1 class="title">HTML & CSS の開発環境を用意しよう！</h1>
-    <p>自分のPCでWebページを開発する方法を学習しましょう!</p>
+    <a class="skip-link" href="#main">コンテンツへスキップ</a>
 
+    <header class="site-header" role="banner">
+      <h1 class="title">HTML・CSS の開発環境を用意しよう</h1>
+      <nav aria-label="主なナビゲーション">
+        <ul class="nav">
+          <li><a href="#intro">はじめに</a></li>
+          <li><a href="#steps">ステップ</a></li>
+          <li><a href="#faq">よくある質問</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main" class="container" role="main">
+      <section id="intro" aria-labelledby="intro-title">
+        <h2 id="intro-title" class="visually-hidden">はじめに</h2>
+        <figure class="hero">
+          <img src="top.png" alt="Progate 学習のイメージ">
+        </figure>
+        <p class="lead">自分のPCでWebページを開発する方法を学びましょう。</p>
+        <a class="button primary" href="#steps" role="button" aria-label="学習をはじめる">学習をはじめる</a>
+      </section>
+
+      <section id="steps" class="card" aria-labelledby="steps-title">
+        <h2 id="steps-title">セットアップのステップ</h2>
+        <ol>
+          <li>コードエディタをインストールする（例：VS Code）。</li>
+          <li>ブラウザを最新に更新する（例：Chrome）。</li>
+          <li>プロジェクト用のフォルダを作成する。</li>
+          <li>このサンプルを保存して、ブラウザで開く。</li>
+        </ol>
+      </section>
+
+      <section id="faq" class="card" aria-labelledby="faq-title">
+        <h2 id="faq-title">よくある質問</h2>
+        <details>
+          <summary>文字化けします</summary>
+          <p>HTMLの&lt;head&gt;に文字コード（UTF-8）が設定されているか確認してください。</p>
+        </details>
+        <details>
+          <summary>画像が表示されません</summary>
+          <p>ファイル名とパスが正しいか、拡張子まで含めて確認してください。</p>
+        </details>
+      </section>
+    </main>
   </body>
 </html>
